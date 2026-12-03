@@ -6,7 +6,7 @@ permalink: /terms
 
 # Terms of Service
 
-**Last updated: October 2, 2026**
+**Last updated: December 4, 2026**
 
 Readglide, a teleprompter for iPhone and iPad, is made and sold by Kohei Omori, a one-person business in Japan ("the developer" on this page). What follows is the arrangement between the developer and anyone who gets or uses Readglide. By getting Readglide or starting to use it, you agree to it.
 
@@ -37,7 +37,7 @@ Some uses are ruled out as well:
 
 The price is paid once, when you download. That unlocks every feature, and nothing is left to buy afterwards: nothing is sold inside the app, there is no subscription, and no plan renews itself.
 
-The developer sets the price in App Store Connect; the App Store displays it converted into your currency. In Japan Readglide costs ¥300, consumption tax included. US buyers pay US $1.99, plus sales tax added at checkout where it applies. Everywhere else, the figure is Apple's conversion.
+The developer sets the price in App Store Connect; the App Store displays it converted into your currency. In Japan Readglide costs ¥600, consumption tax included. US buyers pay US $3.99, plus sales tax added at checkout where it applies. Everywhere else, the figure is Apple's conversion.
 
 Payment is taken by Apple, from whatever method your Apple ID uses, and card numbers and similar details never reach the developer. To ask for your money back, contact Apple Support (https://support.apple.com/HT204084); Apple decides on refunds, and the developer follows that decision. A future price change would apply to purchases from then on. Copies already bought are left untouched.
 
